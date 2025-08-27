@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sacolas no Atacado e Varejo – Preços Imbatíveis</title>
+  <meta name="description" content="Sacolas VG Branca no atacado e varejo com preços especiais. Descontos para revendedores e entrega rápida. Confira a tabela de preços!" />
+  <style>
+    :root{
+      --bg:#0f172a;
+      --panel:#111827;
+      --card:#0b1226;
+      --text:#e5e7eb;
+      --muted:#94a3b8;
+      --brand:#22c55e;
+      --brand-2:#3b82f6;
+      --accent:#f59e0b;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Inter,"Helvetica Neue",Arial,sans-serif;background:linear-gradient(180deg,#0b1023, #0f172a 35%, #0b1023);color:var(--text)}
+    .container{max-width:1100px;margin:auto;padding:24px}
+    header{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:20px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:48px;height:48px;border-radius:12px;background:radial-gradient(circle at 30% 30%, var(--brand), var(--brand-2));box-shadow:0 10px 30px rgba(34,197,94,.3)}
+    h1{font-size:clamp(24px,3vw,36px);margin:0}
+    .tag{font-size:12px;color:var(--bg);background:linear-gradient(45deg,var(--brand),var(--brand-2));padding:6px 10px;border-radius:999px;font-weight:700;letter-spacing:.4px}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center;padding:28px;border-radius:20px;background:linear-gradient(135deg,rgba(59,130,246,.15),rgba(34,197,94,.12));border:1px solid rgba(148,163,184,.18)}
+    .hero h2{font-size:clamp(22px,3.2vw,40px);margin:.2rem 0 .6rem}
+    .hero p{color:var(--muted);margin:0 0 1rem}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+    .btn{appearance:none;border:none;border-radius:14px;padding:12px 18px;font-weight:700;cursor:pointer;transition:transform .08s ease, box-shadow .2s ease;background:var(--brand);color:#04110a;box-shadow:0 10px 30px rgba(34,197,94,.25)}
+    .btn:hover{transform:translateY(-1px)}
+    .btn.alt{background:transparent;color:var(--text);border:1px solid rgba(148,163,184,.25)}
+
+    .card{background:rgba(2,6,23,.5);border:1px solid rgba(148,163,184,.12);border-radius:18px;padding:20px}
+    .grid{display:grid;gap:18px}
+    @media(min-width:900px){.grid.cols-3{grid-template-columns:repeat(3,1fr)}}
+
+    .pill{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border:1px solid rgba(148,163,184,.2);border-radius:999px;color:var(--muted);font-size:12px}
+
+    table{width:100%;border-collapse:separate;border-spacing:0 10px}
+    thead th{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);text-align:left;padding:0 14px}
+    tbody td{background:rgba(2,6,23,.6);border:1px solid rgba(148,163,184,.15);padding:12px 14px}
+    tbody tr td:first-child{border-radius:12px 0 0 12px}
+    tbody tr td:last-child{border-radius:0 12px 12px 0;text-align:right;font-weight:800;color:#eafff2}
+
+    .badge{display:inline-block;background:rgba(34,197,94,.15);color:#c5f2d6;border:1px solid rgba(34,197,94,.35);padding:4px 8px;border-radius:10px;font-weight:700;font-size:12px}
+    .note{color:var(--muted);font-size:14px}
+    .faq details{background:rgba(2,6,23,.5);border:1px solid rgba(148,163,184,.15);border-radius:14px;padding:14px}
+    .faq summary{cursor:pointer;font-weight:700}
+    footer{margin:34px 0 20px;color:var(--muted);font-size:14px;text-align:center}
+    .whatsapp{display:inline-flex;align-items:center;gap:10px}
+    .whatsapp svg{width:18px;height:18px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div class="tag">ATACADO & VAREJO</div>
+          <h1>Sacolas VG Branca – Preços para Revenda e Consumo</h1>
+        </div>
+      </div>
+      <a class="btn alt whatsapp" href="https://wa.me/5592991404699" target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M19.11 17.27c-.29-.16-1.72-.95-1.98-1.06-.27-.1-.47-.16-.67.16-.19.32-.77 1.06-.94 1.28-.17.21-.35.24-.64.08-.29-.16-1.22-.45-2.32-1.45-.86-.77-1.45-1.72-1.62-2-.17-.29-.02-.44.14-.6.14-.14.32-.37.48-.56.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.5-.17 0-.37-.02-.56-.02s-.51.07-.78.37c-.27.29-1.02 1-1.02 2.42 0 1.43 1.05 2.8 1.19 2.99.14.19 2.08 3.18 5.04 4.46.71.31 1.26.49 1.69.63.71.22 1.35.19 1.86.11.57-.08 1.72-.7 1.97-1.38.24-.67.24-1.25.17-1.37-.06-.11-.24-.19-.53-.35z"/></svg>
+        WhatsApp
+      </a>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h2>Qualidade que rende mais lucro para você</h2>
+        <p>Atendemos <strong>revendedores (atacado)</strong> e também <strong>consumidores finais (varejo)</strong> com preços competitivos e estoque constante. Emita seu pedido agora pelo WhatsApp.</p>
+        <div class="cta">
+          <a class="btn" href="https://wa.me/5592991404699?text=Olá!%20Quero%20fazer%20um%20pedido%20de%20sacolas." target="_blank" rel="noopener">Fazer pedido no WhatsApp</a>
+          <a class="btn alt" href="#tabela">Ver tabela de preços</a>
+        </div>
+        <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+          <span class="pill">Nota fiscal e garantia</span>
+          <span class="pill">Envio rápido</span>
+          <span class="pill">Desconto progressivo no atacado</span>
+        </div>
+      </div>
+      <div class="card">
+        <p class="note"><strong>Dica:</strong> Para revenda, consulte condições especiais para volumes acima de <strong>5.000 un</strong> por referência.</p>
+        <p class="note">Personalização com sua marca sob consulta.</p>
+      </div>
+    </section>
+
+    <section id="tabela" style="margin-top:32px" class="card">
+      <div style="display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap">
+        <h3 style="margin:0;font-size:22px">Tabela de Preços • Sacola VG Branca</h3>
+        <span class="badge">Valores por 1.000 unidades</span>
+      </div>
+      <div class="note" style="margin:6px 0 14px">* Medidas no formato <em>Largura × Altura × Espessura</em>. Capacidade aproximada indicada em quilos (kg).</div>
+      <div style="overflow:auto">
+        <table aria-label="Tabela de preços das sacolas VG Branca">
+          <thead>
+            <tr>
+              <th>Produto</th>
+              <th>Medidas</th>
+              <th>Capacidade</th>
+              <th>Embalagem</th>
+              <th>Preço (R$)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Sacola VG Branca</td>
+              <td>30 × 35 × 0,0019</td>
+              <td>2 kg</td>
+              <td>1.000 un</td>
+              <td>36,80</td>
+            </tr>
+            <tr>
+              <td>Sacola VG Branca</td>
+              <td>30 × 38 × 0,0019</td>
+              <td>3 kg</td>
+              <td>1.000 un</td>
+              <td>44,80</td>
+            </tr>
+            <tr>
+              <td>Sacola VG Branca</td>
+              <td>30 × 43 × 0,0019</td>
+              <td>5 kg</td>
+              <td>1.000 un</td>
+              <td>49,60</td>
+            </tr>
+            <tr>
+              <td>Sacola VG Branca</td>
+              <td>45 × 48 × 0,0020</td>
+              <td>8 kg</td>
+              <td>1.000 un</td>
+              <td>80,00</td>
+            </tr>
+            <tr>
+              <td>Sacola VG Branca</td>
+              <td>45 × 52 × 0,0020</td>
+              <td>10 kg</td>
+              <td>1.000 un</td>
+              <td>86,40</td>
+            </tr>
+            <tr>
+              <td>Sacola VG Branca</td>
+              <td>45 × 60 × 0,0035</td>
+              <td>15 kg</td>
+              <td>1.000 un</td>
+              <td>144,00</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note" style="margin-top:10px">Valores sujeitos a alteração sem aviso. Consulte disponibilidade de estoque.</div>
+      <div class="cta" style="margin-top:14px">
+        <a class="btn" href="https://wa.me/5592991404699?text=Olá!%20Quero%20comprar%20sacolas%20VG%20Branca%20conforme%20a%20tabela." target="_blank" rel="noopener">Pedir agora</a>
+        <a class="btn alt" href="#contato">Falar com vendedor</a>
+      </div>
+    </section>
+
+    <section style="margin-top:24px" class="grid cols-3">
+      <div class="card">
+        <h4 style="margin:0 0 8px">Atacado</h4>
+        <p class="note">Condições especiais para compras em volume. Emissão de NF-e e pedidos recorrentes.</p>
+      </div>
+      <div class="card">
+        <h4 style="margin:0 0 8px">Varejo</h4>
+        <p class="note">Precisa de poucas unidades? Também vendemos para uso próprio com o mesmo padrão de qualidade.</p>
+      </div>
+      <div class="card">
+        <h4 style="margin:0 0 8px">Entrega</h4>
+        <p class="note">Envio rápido para sua região. Retirada e frete a combinar no WhatsApp.</p>
+      </div>
+    </section>
+
+    <section id="faq" style="margin-top:24px" class="faq grid">
+      <div class="card">
+        <h3 style="margin:0 0 8px;font-size:18px">Dúvidas frequentes</h3>
+        <details>
+          <summary>Qual é o pedido mínimo para atacado?</summary>
+          <p class="note">A partir de 5.000 unidades por referência. Para volumes maiores, oferecemos descontos progressivos.</p>
+        </details>
+        <details>
+          <summary>Vocês personalizam as sacolas?</summary>
+          <p class="note">Sim, sob consulta. Informe a arte, quantidade e prazo desejado.</p>
+        </details>
+        <details>
+          <summary>Quais as formas de pagamento?</summary>
+          <p class="note">Pix, cartão e faturamento para CNPJ aprovado. Detalhes no atendimento.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contato" style="margin-top:24px" class="card">
+      <h3 style="margin:0 0 8px">Fale com a gente</h3>
+      <p class="note">Preferimos WhatsApp para agilizar o atendimento. Se quiser, inclua seu nome, CNPJ (se houver) e a referência desejada.</p>
+      <div class="cta">
+        <a class="btn whatsapp" href="https://wa.me/5592991404699?text=Olá!%20Tenho%20interesse%20em%20sacolas%20VG%20Branca." target="_blank" rel="noopener">
+          <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M19.11 17.27c-.29-.16-1.72-.95-1.98-1.06-.27-.1-.47-.16-.67.16-.19.32-.77 1.06-.94 1.28-.17.21-.35.24-.64.08-.29-.16-1.22-.45-2.32-1.45-.86-.77-1.45-1.72-1.62-2-.17-.29-.02-.44.14-.6.14-.14.32-.37.48-.56.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.56-.08-.16-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.5-.17 0-.37-.02-.56-.02s-.51.07-.78.37c-.27.29-1.02 1-1.02 2.42 0 1.43 1.05 2.8 1.19 2.99.14.19 2.08 3.18 5.04 4.46.71.31 1.26.49 1.69.63.71.22 1.35.19 1.86.11.57-.08 1.72-.7 1.97-1.38.24-.67.24-1.25.17-1.37-.06-.11-.24-.19-.53-.35z"/></svg>
+          Chamar no WhatsApp
+        </a>
+        <a class="btn alt" href="mailto:Gabisuprimentoseserviços@gmail.com">Gabisuprimentoseserviços@gmail.com</a>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="y"></span> Sua Empresa • Sacolas VG Branca
+    </footer>
+  </div>
+  <script
